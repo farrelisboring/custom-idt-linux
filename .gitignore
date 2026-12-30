@@ -1,0 +1,30 @@
+# Ignore all Markdown files at any depth
+*.md
+
+# VM disk images and ISOs
+*.img
+*.qcow2
+*.iso
+qemu-kdev/*.img
+qemu-kdev/*.qcow2
+qemu-kdev/*.iso
+
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local cloud-init credentials / temp helpers
+qemu-kdev/cloud-init/user-data
+*.askpass.cmd
+
+# Kernel module build artifacts
+*.ko
+*.o
+*.mod
+*.mod.c
+*.order
+Module.symvers
+.*.cmd
+.tmp_versions/
+
